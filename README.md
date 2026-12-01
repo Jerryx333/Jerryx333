@@ -36,13 +36,13 @@
 ### 🔥 最近在忙
 
 <!-- RECENT:START -->
-- [heya](https://github.com/Jerryx333/heya) · 2026-11-30：Heya: a personal AI assistant on your always-on Mac, with Mac, iPhone and Android apps
-- [aiw](https://github.com/Jerryx333/aiw) · 2026-11-28：Fewer main-session tokens for Claude Code / Codex: hand off code reading, edits and tests to another model; the main session only writes the task and verifies.
-- [agent-use-adapters](https://github.com/Jerryx333/agent-use-adapters) · 2026-11-27：Ready-to-use Codex, Claude Code, and OpenCode adapters for agent-use
-- [agent-use](https://github.com/Jerryx333/agent-use) · 2026-11-27：Local, vendor-neutral dispatcher for text-generation agents: ordered fallback, per-route models, review-first results.
-- [1password-use](https://github.com/Jerryx333/1password-use) · 2026-11-05：A 1Password CLI for AI agents: masked by default, secrets only to child processes, a separate vault for agents. Wraps the official op.
+- [heya](https://github.com/Jerryx333/heya) · 2026-12-01：Heya — open-source AI agent orchestration on your own computer: Claude Code, Codex and more, working as a team.
+- [agent-use](https://github.com/Jerryx333/agent-use) · 2026-12-01：Local, vendor-neutral dispatcher for text-generation agents: ordered fallback, per-route models, review-first results.
+- [aiw](https://github.com/Jerryx333/aiw) · 2026-12-01：Fewer main-session tokens for Claude Code / Codex: hand off code reading, edits and tests to another model; the main session only writes the task and verifies.
+- [agent-use-adapters](https://github.com/Jerryx333/agent-use-adapters) · 2026-12-01：Ready-to-use Codex, Claude Code, and OpenCode adapters for agent-use
+- [hongguo-oss](https://github.com/Jerryx333/hongguo-oss) · 2026-12-01：红果短剧非官方开源客户端（iOS，安卓规划中），GPL-3.0，基于 OOIUa/hongguo-ios 独立维护
 
-<sub>每天自动更新 · 2026-11-30</sub>
+<sub>每天自动更新 · 2026-12-01</sub>
 <!-- RECENT:END -->
 
 ---
