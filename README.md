@@ -36,13 +36,13 @@
 ### 🔥 最近在忙
 
 <!-- RECENT:START -->
-- [heya](https://github.com/Jerryx333/heya) · 2026-12-01：Heya — open-source AI agent orchestration on your own computer: Claude Code, Codex and more, working as a team.
-- [agent-use](https://github.com/Jerryx333/agent-use) · 2026-12-01：Local, vendor-neutral dispatcher for text-generation agents: ordered fallback, per-route models, review-first results.
-- [aiw](https://github.com/Jerryx333/aiw) · 2026-12-01：Fewer main-session tokens for Claude Code / Codex: hand off code reading, edits and tests to another model; the main session only writes the task and verifies.
+- [aiw](https://github.com/Jerryx333/aiw) · 2026-12-02：Fewer main-session tokens for Claude Code / Codex: hand off code reading, edits and tests to another model; the main session only writes the task and verifies.
+- [agent-use](https://github.com/Jerryx333/agent-use) · 2026-12-02：Local, vendor-neutral dispatcher for text-generation agents: ordered fallback, per-route models, review-first results.
+- [heya](https://github.com/Jerryx333/heya) · 2026-12-02：Heya — open-source AI agent orchestration on your own computer: Claude Code, Codex and more, working as a team.
 - [agent-use-adapters](https://github.com/Jerryx333/agent-use-adapters) · 2026-12-01：Ready-to-use Codex, Claude Code, and OpenCode adapters for agent-use
 - [hongguo-oss](https://github.com/Jerryx333/hongguo-oss) · 2026-12-01：红果短剧非官方开源客户端（iOS，安卓规划中），GPL-3.0，基于 OOIUa/hongguo-ios 独立维护
 
-<sub>每天自动更新 · 2026-12-01</sub>
+<sub>每天自动更新 · 2026-12-02</sub>
 <!-- RECENT:END -->
 
 ---
