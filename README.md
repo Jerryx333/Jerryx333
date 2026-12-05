@@ -42,7 +42,7 @@
 - [agent-use](https://github.com/Jerryx333/agent-use) · 2026-12-02：Local, vendor-neutral dispatcher for text-generation agents: ordered fallback, per-route models, review-first results.
 - [agent-use-adapters](https://github.com/Jerryx333/agent-use-adapters) · 2026-12-01：Ready-to-use Codex, Claude Code, and OpenCode adapters for agent-use
 
-<sub>每天自动更新 · 2026-12-04</sub>
+<sub>每天自动更新 · 2026-12-05</sub>
 <!-- RECENT:END -->
 
 ---
