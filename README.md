@@ -42,7 +42,7 @@
 - [heya](https://github.com/Jerryx333/heya) · 2026-12-03：Heya — open-source AI agent orchestration on your own computer: Claude Code, Codex and more, working as a team.
 - [agent-use](https://github.com/Jerryx333/agent-use) · 2026-12-02：Local, vendor-neutral dispatcher for text-generation agents: ordered fallback, per-route models, review-first results.
 
-<sub>每天自动更新 · 2026-12-22</sub>
+<sub>每天自动更新 · 2026-12-23</sub>
 <!-- RECENT:END -->
 
 ---
