@@ -42,7 +42,7 @@
 - [hongguo-oss](https://github.com/Jerryx333/hongguo-oss) · 2026-12-10：红果短剧非官方开源客户端（iOS，安卓规划中），GPL-3.0，基于 OOIUa/hongguo-ios 独立维护
 - [heya](https://github.com/Jerryx333/heya) · 2026-12-03：Heya — open-source AI agent orchestration on your own computer: Claude Code, Codex and more, working as a team.
 
-<sub>每天自动更新 · 2026-12-25</sub>
+<sub>每天自动更新 · 2026-12-26</sub>
 <!-- RECENT:END -->
 
 ---
