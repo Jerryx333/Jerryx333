@@ -42,7 +42,7 @@
 - [hongguo-oss](https://github.com/Jerryx333/hongguo-oss) · 2026-12-10：红果短剧非官方开源客户端（iOS，安卓规划中），GPL-3.0，基于 OOIUa/hongguo-ios 独立维护
 - [agent-use](https://github.com/Jerryx333/agent-use) · 2026-12-02：Local, vendor-neutral dispatcher for text-generation agents: ordered fallback, per-route models, review-first results.
 
-<sub>每天自动更新 · 2026-12-29</sub>
+<sub>每天自动更新 · 2026-12-30</sub>
 <!-- RECENT:END -->
 
 ---
